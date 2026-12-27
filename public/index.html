@@ -291,7 +291,7 @@
         <div class="setting">
           <label for="s-listen">Allow incoming connections</label>
           <input type="checkbox" class="switch" id="s-listen" data-key="listen">
-          <p class="muted small">Other nodes can connect to yours. For nodes outside your home network, the P2P port must also be forwarded on your router.</p>
+          <p class="muted small">Other nodes can connect to yours. For nodes outside your home network, forward TCP port <strong id="s-p2p-port">8790</strong> on your router to this Umbrel.<span id="s-p2p-note" hidden> Meowcoin normally uses 8788, but on umbrelOS another app holds that port, so this node listens on <span id="s-p2p-port2">8790</span> instead.</span></p>
         </div>
         <div class="setting">
           <label for="s-maxconnections">Maximum connections</label>

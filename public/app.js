@@ -413,6 +413,9 @@ function renderP2p() {
   if (!connect) return;
   const host = localAddresses.length ? localAddresses[0].replace(/:\d+$/, '') : location.hostname;
   $('p2p-addr').textContent = `${host.includes(':') ? `[${host}]` : host}:${connect.p2pPort}`;
+  $('s-p2p-port').textContent = connect.p2pPort;
+  $('s-p2p-port2').textContent = connect.p2pPort;
+  $('s-p2p-note').hidden = connect.p2pPort === 8788;
 }
 // Values the page masks on screen. Copy takes the real one, not the dots.
 const secrets = {};
